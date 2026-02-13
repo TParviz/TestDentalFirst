@@ -68,7 +68,6 @@ import tj.azail.testdentalfirst.ui.theme.RedHeart
 fun CatalogScreen() {
     val viewModel: CatalogViewModel = hiltViewModel()
     val state by viewModel.state.collectAsState()
-
     CatalogScreenUi(
         state = state,
         handleIntent = viewModel::handleIntent,
